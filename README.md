@@ -1,12 +1,12 @@
-<img src="https://raw.githubusercontent.com/ractopen/ractopen/main/header.svg" width="100%" alt="Terminal Boot">
+<img src="./header.svg" width="100%" alt="Terminal Boot">
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/ractopen/ractopen/main/about.svg" width="100%" alt="Terminal Cat">
+<img src="./about.svg" width="100%" alt="Terminal Cat">
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/ractopen/ractopen/main/skills.svg" width="100%" alt="Terminal Skills">
+<img src="./skills.svg" width="100%" alt="Terminal Skills">
 
 <br/>
 
@@ -14,4 +14,4 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/ractopen/ractopen/main/footer.svg" width="100%" alt="Terminal Logout">
+<img src="./footer.svg" width="100%" alt="Terminal Logout">
