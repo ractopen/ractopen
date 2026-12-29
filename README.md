@@ -41,7 +41,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://dreamhunter.pages.dev/">
-        <img src="https://raw.githubusercontent.com/RymeCo/DreamHunter/main/docs/assets/ss1.jpg" width="100%" alt="DreamHunter">
+        <img src="https://raw.githubusercontent.com/ractopen/ractopen/main/assets/dreamhunter-ss1.jpg" width="100%" alt="DreamHunter">
       </a>
       <br/><br/>
       <strong><a href="https://github.com/RymeCo/DreamHunter">DreamHunter</a></strong> &mdash; <code>Flutter / Flame</code><br/>
