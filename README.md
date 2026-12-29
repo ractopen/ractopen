@@ -36,7 +36,7 @@
       </a>
       <br/><br/>
       <strong><a href="https://rymeco.pages.dev/">RymeCo</a></strong> &mdash; <code>Founder &amp; Studio</code><br/>
-      My independent software and games company housing Ryme Games and Ryme Software.<br/>
+      Independent software and games studio housing Ryme Games and Ryme Software.<br/>
       <a href="https://rymeco.pages.dev/">Website</a> &middot; <a href="https://rymeco.pages.dev/divisions">Divisions</a> &middot; <a href="https://github.com/RymeCo">GitHub</a>
     </td>
     <td width="50%" valign="top">
@@ -70,7 +70,7 @@
       </a>
       <br/><br/>
       <strong><a href="https://github.com/ractopen/BSOD-Surprise">BSOD-Surprise</a></strong> &mdash; <code>C / Win32 / Wayland</code><br/>
-      Ultra-lightweight native Windows and Linux Wayland BSOD overlay with Web Edition.<br/>
+      Native Windows and Linux Wayland BSOD overlay with Web Edition.<br/>
       <a href="https://ractopen.github.io/BSOD-Surprise/">Web Edition</a> &middot; <a href="https://github.com/ractopen/BSOD-Surprise">Repository</a>
     </td>
   </tr>
